@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Beadando\bin\Debug\net8.0\Beadando.exe
+C:\Users\User\source\repos\Beadando\bin\Debug\net8.0\Beadando.deps.json
+C:\Users\User\source\repos\Beadando\bin\Debug\net8.0\Beadando.runtimeconfig.json
+C:\Users\User\source\repos\Beadando\bin\Debug\net8.0\Beadando.dll
+C:\Users\User\source\repos\Beadando\bin\Debug\net8.0\Beadando.pdb
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.AssemblyInfo.cs
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.dll
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\refint\Beadando.dll
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.pdb
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\Beadando.genruntimeconfig.cache
+C:\Users\User\source\repos\Beadando\obj\Debug\net8.0\ref\Beadando.dll
